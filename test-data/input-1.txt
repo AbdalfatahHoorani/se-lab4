@@ -1,0 +1,5 @@
+# 10 in each store, zero failure
+GT4500,10,0.0,10,0.0
+TORPEDO,SINGLE
+TORPEDO,ALL
+EXIT
